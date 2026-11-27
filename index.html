@@ -5,46 +5,42 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>SHAH ENTERPRISE | Heavy Fabrication, High Mast Towers & Industrial Engineering</title>
     <meta name="description" content="SHAH ENTERPRISE - Industrial Heavy Fabrication, Precision MIG Welding, Custom Job Brackets, Shade Structures, High Mast Towers, Monopoles & Heavy Alignment.">
+    <meta name="theme-color" content="#071326">
 
     <!-- Favicon (Browser Tab & Google Search Result Logo) -->
-    <link rel="icon" type="image/png" sizes="48x48" href="logo_1.png">
-    <link rel="icon" type="image/png" sizes="192x192" href="logo_1.png">
-    <link rel="shortcut icon" href="logo_1.png" type="image/png">
-    <link rel="apple-touch-icon" sizes="180x180" href="logo_1.png">
+    <link rel="icon" type="image/png" href="./logo_1.png?v=3">
+    <link rel="shortcut icon" type="image/png" href="./logo_1.png?v=3">
+    <link rel="apple-touch-icon" href="./logo_1.png?v=3">
 
-    <!-- Favicon (Browser Tab & Google Search Result Logo) -->
-    <link rel="icon" type="image/png" href="./logo_1.png?v=2">
-    <link rel="shortcut icon" type="image/png" href="./logo_1.png?v=2">
-    <link rel="apple-touch-icon" href="./logo_1.png?v=2">
-
-    <!-- Open Graph / WhatsApp / Social Share Preview Logo -->
-    <!-- NOTE: Replace YOUR-DOMAIN.COM with your live website URL -->
+    <!-- Open Graph / WhatsApp / Social Share Preview -->
     <meta property="og:title" content="SHAH ENTERPRISE | Heavy Fabrication, High Mast Towers & Industrial Engineering">
     <meta property="og:description" content="Heavy Structural Fabrication, Precision MIG Welding, Custom Job Brackets, Shade Structures, High Mast Towers, Monopoles & Heavy Alignment.">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://shahenterprises.ind.in/">
-    <meta property="og:image" content="https://shahenterprises.ind.in/logo.png">
+    <meta property="og:image" content="https://shahenterprises.ind.in/logo_1.png">
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:image" content="https://shahenterprises.ind.in/logo.png">
+    <meta name="twitter:image" content="https://shahenterprises.ind.in/logo_1.png">
 
     <!-- Google Search Organization Logo Schema (JSON-LD) -->
-    <!-- NOTE: Replace YOUR-DOMAIN.COM with your live website URL -->
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
       "@type": "Organization",
       "name": "SHAH ENTERPRISE",
       "url": "https://shahenterprises.ind.in",
-      "logo": "https://shahenterprises.ind.in/logo.png"
+      "logo": "https://shahenterprises.ind.in/logo_1.png"
     }
     </script>
 
-    <!-- Tailwind CSS -->
-    <script src="https://cdn.tailwindcss.com"></script>
-    <!-- Google Fonts: Teko for Industrial Headings, Inter for Body, Rajdhani for Tech Specs -->
+    <!-- Preconnect -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Rajdhani:wght@600;700&family=Teko:wght@500;600;700&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Rajdhani:wght@600;700&family=Teko:wght@500;600;700&display=swap" rel="stylesheet">
     <!-- Font Awesome Icons -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
 
@@ -72,21 +68,21 @@
                     }
                 }
             }
-        }
+        };
     </script>
 
     <style>
         body {
             background-color: #f8fafc;
             color: #0f172a;
-            overflow-x: hidden;
+            overflow-x: clip;
         }
 
-        /* Clean SE Emblem Framing from logo.png for Header & Footer */
+        /* Clean Responsive Logo Badge */
         .se-logo-badge {
             background: linear-gradient(135deg, #0f3161 0%, #2563eb 50%, #38bdf8 100%);
             padding: 2px;
-            box-shadow: 0 4px 14px rgba(15, 76, 129, 0.28);
+            box-shadow: 0 4px 12px rgba(15, 76, 129, 0.25);
         }
 
         .se-logo-inner {
@@ -99,18 +95,17 @@
             justify-content: center;
         }
 
-        .se-logo-emblem {
+        .se-logo-img {
             width: 100%;
             height: 100%;
             object-fit: cover;
-            clip-path: inset(0 0 45% 0);
-            transform: translateY(21.5%) scale(1.62);
+            display: block;
         }
 
         /* Engineering Blueprint Hero Grid */
         .blueprint-bg {
-            background: linear-gradient(135deg, #071326 0%, #0f3161 55%, #0f4c81 100%);
-            background-image: 
+            background-color: #071326;
+            background-image:
                 linear-gradient(to right, rgba(255, 255, 255, 0.06) 1px, transparent 1px),
                 linear-gradient(to bottom, rgba(255, 255, 255, 0.06) 1px, transparent 1px),
                 linear-gradient(135deg, #071326 0%, #0f3161 60%, #1d4ed8 100%);
@@ -118,7 +113,7 @@
         }
 
         .light-grid-bg {
-            background-image: 
+            background-image:
                 linear-gradient(to right, rgba(37, 99, 235, 0.05) 1px, transparent 1px),
                 linear-gradient(to bottom, rgba(37, 99, 235, 0.05) 1px, transparent 1px);
             background-size: 36px 36px;
@@ -128,126 +123,111 @@
             background: #ffffff;
             border: 1px solid #e2e8f0;
             box-shadow: 0 4px 20px -2px rgba(15, 76, 129, 0.06);
-            transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+            transition: transform 0.28s cubic-bezier(0.16, 1, 0.3, 1), border-color 0.28s ease, box-shadow 0.28s ease;
         }
 
         .card-corporate:hover {
-            transform: translateY(-6px);
+            transform: translateY(-5px);
             border-color: #2563eb;
             box-shadow: 0 20px 35px -10px rgba(37, 99, 235, 0.18);
         }
 
-        .blue-glow {
-            box-shadow: 0 0 25px rgba(37, 99, 235, 0.35);
-        }
-
-        /* Custom Scrollbar */
-        ::-webkit-scrollbar {
-            width: 8px;
-        }
-        ::-webkit-scrollbar-track {
-            background: #f1f5f9;
-        }
-        ::-webkit-scrollbar-thumb {
-            background: #1d4ed8;
-            border-radius: 4px;
-        }
-        ::-webkit-scrollbar-thumb:hover {
-            background: #0f4c81;
-        }
+        ::-webkit-scrollbar { width: 8px; }
+        ::-webkit-scrollbar-track { background: #f1f5f9; }
+        ::-webkit-scrollbar-thumb { background: #1d4ed8; border-radius: 4px; }
+        ::-webkit-scrollbar-thumb:hover { background: #0f4c81; }
     </style>
 </head>
 <body class="antialiased selection:bg-royal-600 selection:text-white">
 
     <!-- Top Corporate Announcement & Bilingual Bar -->
-    <div class="bg-royal-950 text-white text-xs py-2.5 px-4 sm:px-8 border-b border-royal-800">
-        <div class="max-w-7xl mx-auto flex flex-wrap justify-between items-center gap-2">
-            <div class="flex items-center space-x-4">
-                <span class="flex items-center gap-1.5 font-tech font-bold tracking-wider text-sky-400">
-                    <i class="fa-solid fa-certificate"></i>
-               </span>
-                <span class="hidden md:inline text-slate-600">|</span>
-                <span class="hidden md:flex items-center gap-1.5 text-blue-100">
-                    <i class="fa-solid fa-check-double text-sky-400"></i> Fabrication • MIG Welding • Job Brackets • High Mast • Monopoles
+    <div class="bg-royal-950 text-white text-[11px] sm:text-xs py-2 px-3 sm:px-8 border-b border-royal-800">
+        <div class="max-w-7xl mx-auto flex items-center justify-between gap-2">
+            <div class="flex items-center gap-3 min-w-0">
+                <span class="flex items-center gap-1.5 text-blue-100 truncate">
+                    <i class="fa-solid fa-check-double text-sky-400 shrink-0"></i>
+                    <span class="truncate">Fabrication • MIG Welding • Job Brackets • High Mast • Monopoles</span>
                 </span>
             </div>
-            <div class="flex items-center space-x-3 ml-auto">
-                <button onclick="toggleLanguage()" id="langToggleBtn" class="bg-white/10 hover:bg-white hover:text-royal-900 text-white border border-white/25 px-3 py-1 rounded-md font-semibold transition text-xs flex items-center gap-1.5">
-                    <i class="fa-solid fa-language text-sky-300"></i> <span>हिंदी / Hinglish View</span>
+            <div class="flex items-center gap-3 shrink-0">
+                <button type="button" onclick="toggleLanguage()" id="langToggleBtn" class="bg-white/10 hover:bg-white hover:text-royal-900 text-white border border-white/25 px-2.5 sm:px-3 py-1 rounded-md font-semibold transition text-[11px] sm:text-xs flex items-center gap-1.5 whitespace-nowrap">
+                    <i class="fa-solid fa-language text-sky-300"></i> <span>हिंदी / Hinglish</span>
                 </button>
-                <a href="#contact" class="text-blue-200 hover:text-white transition hidden sm:inline-flex items-center gap-1 font-medium">
+                <a href="#contact" class="text-blue-200 hover:text-white transition hidden sm:inline-flex items-center gap-1 font-medium whitespace-nowrap">
                     <i class="fa-solid fa-phone-volume text-sky-400"></i> Direct Quote Desk
                 </a>
             </div>
         </div>
     </div>
 
-    <!-- Main Sticky Navbar (Crisp White & Royal Blue Theme) -->
+    <!-- Main Sticky Navbar (Mobile-First Responsive) -->
     <header class="sticky top-0 z-50 bg-white/95 backdrop-blur-md border-b border-slate-200 shadow-sm">
-        <div class="max-w-7xl mx-auto px-4 sm:px-8 h-20 flex items-center justify-between">
+        <div class="max-w-7xl mx-auto px-3 sm:px-8 h-16 sm:h-20 flex items-center justify-between gap-2">
             <!-- Brand SE Logo Badge + Company Name -->
-            <a href="#home" class="flex items-center gap-3.5 group">
-                <div class="se-logo-badge w-12 h-12 sm:w-14 sm:h-14 rounded-xl group-hover:scale-105 transition shrink-0">
-                    <div class="se-logo-inner rounded-[10px]">
-                        <img src="logo.png" alt="SHAH ENTERPRISE Logo" class="se-logo-emblem">
+            <a href="#home" class="flex items-center gap-2.5 sm:gap-3.5 min-w-0 flex-1 lg:flex-initial group">
+                <div class="se-logo-badge w-10 h-10 sm:w-14 sm:h-14 rounded-lg sm:rounded-xl group-hover:scale-105 transition shrink-0">
+                    <div class="se-logo-inner rounded-[6px] sm:rounded-[10px]">
+                        <img src="./logo_1.png" alt="SHAH ENTERPRISE Logo" width="56" height="56" loading="eager" class="se-logo-img">
                     </div>
                 </div>
-                <div>
-                    <div class="flex items-center gap-1.5">
-                        <span class="font-display text-3xl sm:text-4xl font-bold tracking-wider text-royal-900 leading-none">SHAH <span class="text-royal-600">ENTERPRISE</span></span>
-                    </div>
-                    <p class="text-[11px] font-tech font-bold uppercase tracking-[0.18em] text-slate-500 -mt-0.5">शाह एंटरप्राइज • Heavy Fabrication & Towers</p>
+                <div class="min-w-0">
+                    <span class="block font-display text-2xl sm:text-4xl font-bold tracking-wide sm:tracking-wider text-royal-900 leading-none whitespace-nowrap">
+                        SHAH <span class="text-royal-600">ENTERPRISE</span>
+                    </span>
+                    <p class="text-[9px] sm:text-[11px] font-tech font-bold uppercase tracking-[0.06em] sm:tracking-[0.18em] text-slate-500 truncate mt-0.5">
+                        शाह एंटरप्राइज • Heavy Fabrication & Towers
+                    </p>
                 </div>
             </a>
 
             <!-- Desktop Navigation -->
-            <nav class="hidden lg:flex items-center space-x-7 text-sm font-semibold text-slate-700">
+            <nav class="hidden lg:flex items-center space-x-6 text-sm font-semibold text-slate-700 shrink-0" aria-label="Main Navigation">
                 <a href="#home" class="hover:text-royal-600 transition">Home</a>
-                <a href="#services" class="hover:text-royal-600 transition">8 Core Services</a>
+                <a href="#services" class="hover:text-royal-600 transition">8 Services</a>
                 <a href="#brackets-towers" class="hover:text-royal-600 transition">Towers & Brackets</a>
                 <a href="#projects" class="hover:text-royal-600 transition">Portfolio</a>
-                <a href="#quality" class="hover:text-royal-600 transition">Quality & Alignment</a>
+                <a href="#workshop" class="hover:text-royal-600 transition">Workshop</a>
                 <a href="#contact" class="hover:text-royal-600 transition">Contact</a>
             </nav>
 
             <!-- CTA Button -->
-            <div class="hidden sm:flex items-center gap-3">
-                <a href="#contact" class="bg-gradient-to-r from-royal-700 to-royal-500 hover:from-royal-800 hover:to-royal-600 text-white font-bold px-5 py-2.5 rounded-xl text-sm shadow-md shadow-royal-500/20 transition flex items-center gap-2">
+            <div class="hidden sm:flex items-center gap-3 shrink-0">
+                <a href="#contact" class="bg-gradient-to-r from-royal-700 to-royal-500 hover:from-royal-800 hover:to-royal-600 text-white font-bold px-5 py-2.5 rounded-xl text-sm shadow-md shadow-royal-500/20 transition flex items-center gap-2 whitespace-nowrap">
                     <i class="fa-solid fa-file-signature"></i>
                     <span>Get Work Quote</span>
                 </a>
             </div>
 
             <!-- Mobile Menu Button -->
-            <button onclick="toggleMobileMenu()" class="lg:hidden text-royal-900 hover:text-royal-600 p-2.5 rounded-lg bg-slate-100 border border-slate-200">
-                <i id="menuIcon" class="fa-solid fa-bars text-xl"></i>
+            <button type="button" onclick="toggleMobileMenu()" aria-label="Toggle Menu" aria-expanded="false" id="mobileMenuBtn" class="lg:hidden shrink-0 w-10 h-10 flex items-center justify-center text-royal-900 hover:text-royal-600 rounded-lg bg-slate-100 border border-slate-200">
+                <i id="menuIcon" class="fa-solid fa-bars text-lg"></i>
             </button>
         </div>
 
         <!-- Mobile Menu Dropdown -->
-        <div id="mobileMenu" class="hidden lg:hidden bg-white border-b border-slate-200 px-6 py-5 space-y-3 shadow-lg">
-            <a href="#home" onclick="toggleMobileMenu()" class="block py-2 font-medium text-slate-700 hover:text-royal-600 border-b border-slate-100">Home</a>
-            <a href="#services" onclick="toggleMobileMenu()" class="block py-2 font-medium text-slate-700 hover:text-royal-600 border-b border-slate-100">Our 8 Core Specializations</a>
-            <a href="#brackets-towers" onclick="toggleMobileMenu()" class="block py-2 font-medium text-slate-700 hover:text-royal-600 border-b border-slate-100">High Mast, Monopole & Brackets</a>
-            <a href="#projects" onclick="toggleMobileMenu()" class="block py-2 font-medium text-slate-700 hover:text-royal-600 border-b border-slate-100">Completed Works</a>
-            <a href="#quality" onclick="toggleMobileMenu()" class="block py-2 font-medium text-slate-700 hover:text-royal-600 border-b border-slate-100">Welding & Alignment Standards</a>
-            <a href="#contact" onclick="toggleMobileMenu()" class="block w-full text-center bg-royal-600 text-white font-bold py-3 rounded-xl mt-2 shadow">Get Work Quote</a>
-        </div>
+        <nav id="mobileMenu" class="hidden lg:hidden bg-white border-b border-slate-200 px-5 py-4 space-y-2 shadow-lg" aria-label="Mobile Navigation">
+            <a href="#home" onclick="toggleMobileMenu(false)" class="block py-2 text-sm font-medium text-slate-700 hover:text-royal-600 border-b border-slate-100">Home</a>
+            <a href="#services" onclick="toggleMobileMenu(false)" class="block py-2 text-sm font-medium text-slate-700 hover:text-royal-600 border-b border-slate-100">Our 8 Core Specializations</a>
+            <a href="#brackets-towers" onclick="toggleMobileMenu(false)" class="block py-2 text-sm font-medium text-slate-700 hover:text-royal-600 border-b border-slate-100">High Mast, Monopole & Brackets</a>
+            <a href="#projects" onclick="toggleMobileMenu(false)" class="block py-2 text-sm font-medium text-slate-700 hover:text-royal-600 border-b border-slate-100">Completed Works</a>
+            <a href="#workshop" onclick="toggleMobileMenu(false)" class="block py-2 text-sm font-medium text-slate-700 hover:text-royal-600 border-b border-slate-100">Live Workshop & Team Gallery</a>
+            <a href="#quality" onclick="toggleMobileMenu(false)" class="block py-2 text-sm font-medium text-slate-700 hover:text-royal-600 border-b border-slate-100">Welding & Alignment Standards</a>
+            <a href="#contact" onclick="toggleMobileMenu(false)" class="block w-full text-center bg-royal-600 hover:bg-royal-700 text-white font-bold py-3 rounded-xl mt-2 shadow transition">Get Work Quote</a>
+        </nav>
     </header>
 
-    <!-- HERO SECTION (Deep Royal Blue & Crisp White Engineering Blueprint) -->
-    <section id="home" class="relative blueprint-bg text-white pt-12 pb-20 lg:py-24 overflow-hidden">
-        <!-- Ambient Blue Glows -->
+    <!-- HERO SECTION -->
+    <section id="home" class="relative blueprint-bg text-white pt-10 pb-16 sm:pt-12 sm:pb-20 lg:py-24 overflow-hidden scroll-mt-20">
         <div class="absolute -top-24 -left-24 w-96 h-96 bg-sky-400/15 rounded-full blur-3xl pointer-events-none"></div>
         <div class="absolute bottom-0 right-0 w-[28rem] h-[28rem] bg-blue-500/20 rounded-full blur-3xl pointer-events-none"></div>
 
         <div class="max-w-7xl mx-auto px-4 sm:px-8 relative z-10">
-            <div class="grid lg:grid-cols-12 gap-12 items-center">
+            <div class="grid lg:grid-cols-12 gap-10 lg:gap-12 items-center">
                 <!-- Left Column: Hero Copy -->
-                <div class="lg:col-span-7 space-y-6">
-                    <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white/10 border border-white/25 text-sky-300 text-xs font-tech uppercase tracking-widest font-bold backdrop-blur-sm">
-                        <span class="w-2 h-2 rounded-full bg-sky-400 animate-ping"></span>
-                        SHAH ENTERPRISE • COMPLETE INDUSTRIAL STEEL POWERHOUSE
+                <div class="lg:col-span-7 space-y-5 sm:space-y-6">
+                    <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/10 border border-white/25 text-sky-300 text-[11px] sm:text-xs font-tech uppercase tracking-widest font-bold backdrop-blur-sm">
+                        <span class="w-2 h-2 rounded-full bg-sky-400 animate-ping shrink-0"></span>
+                        <span>SHAH ENTERPRISE • COMPLETE INDUSTRIAL STEEL POWERHOUSE</span>
                     </div>
 
                     <h1 class="font-display text-5xl sm:text-6xl lg:text-7xl font-bold uppercase tracking-tight leading-[0.95] text-white">
@@ -255,7 +235,7 @@
                         BUILT FOR <span class="underline decoration-sky-400 decoration-4 underline-offset-8">HEAVY LOADS.</span>
                     </h1>
 
-                    <p id="heroDesc" class="text-blue-100 text-base sm:text-lg max-w-2xl leading-relaxed">
+                    <p id="heroDesc" class="text-blue-100 text-sm sm:text-lg max-w-2xl leading-relaxed">
                         Welcome to <strong class="text-white">SHAH ENTERPRISE (शाह एंटरप्राइज)</strong>. We specialize in industrial-grade <span class="text-sky-300 font-semibold">Heavy Fabrication</span>, high-penetration <span class="text-sky-300 font-semibold">MIG Welding</span>, custom <span class="text-sky-300 font-semibold">Job Brackets, All-Type Brackets, Shade Structures, High Mast Towers, Monopoles,</span> and precision <span class="text-sky-300 font-semibold">Heavy Alignment</span>.
                     </p>
 
@@ -271,82 +251,64 @@
                     </div>
 
                     <!-- CTA Buttons -->
-                    <div class="flex flex-wrap items-center gap-4 pt-3">
-                        <a href="#contact" class="bg-white hover:bg-sky-50 text-royal-900 font-bold px-7 py-4 rounded-xl shadow-xl transition flex items-center gap-3 text-base">
+                    <div class="flex flex-wrap items-center gap-3 sm:gap-4 pt-2">
+                        <a href="#contact" class="bg-white hover:bg-sky-50 text-royal-900 font-bold px-6 sm:px-7 py-3.5 sm:py-4 rounded-xl shadow-xl transition flex items-center gap-3 text-sm sm:text-base">
                             <span>Get Work Quote</span>
                             <i class="fa-solid fa-arrow-right text-royal-600"></i>
                         </a>
-                        <a href="#services" class="bg-royal-800/80 hover:bg-royal-700 text-white border border-white/25 font-semibold px-6 py-4 rounded-xl transition flex items-center gap-2 text-base backdrop-blur-sm">
-                            <i class="fa-solid fa-layer-group text-sky-300"></i>
-                            <span>Explore 8 Specializations</span>
+                        <a href="#workshop" class="bg-royal-800/80 hover:bg-royal-700 text-white border border-white/25 font-semibold px-5 sm:px-6 py-3.5 sm:py-4 rounded-xl transition flex items-center gap-2 text-sm sm:text-base backdrop-blur-sm">
+                            <i class="fa-solid fa-camera text-sky-300"></i>
+                            <span>Live Workshop Photos</span>
                         </a>
                     </div>
                 </div>
 
-                <!-- Right Column: Blue & White CAD Engineering Blueprint Card -->
+                <!-- Right Column: Live Workshop Card -->
                 <div class="lg:col-span-5">
-                    <div class="bg-white text-slate-900 rounded-2xl p-6 sm:p-7 shadow-2xl border-4 border-white/20 relative overflow-hidden">
-                        <div class="flex items-center justify-between border-b border-slate-200 pb-4 mb-5">
-                            <div class="flex items-center gap-3">
-                                <div class="w-10 h-10 rounded-lg bg-royal-600 text-white flex items-center justify-center font-bold">
-                                    <i class="fa-solid fa-drafting-compass"></i>
+                    <div class="bg-white text-slate-900 rounded-2xl p-5 sm:p-6 shadow-2xl border-4 border-white/20 relative overflow-hidden">
+                        <div class="flex items-center justify-between gap-2 border-b border-slate-200 pb-3.5 mb-4">
+                            <div class="flex items-center gap-3 min-w-0">
+                                <div class="w-10 h-10 rounded-lg bg-royal-600 text-white flex items-center justify-center font-bold shrink-0">
+                                    <i class="fa-solid fa-fire-burner"></i>
                                 </div>
-                                <div>
-                                    <span class="text-[11px] font-tech uppercase tracking-widest text-royal-600 font-bold block">CAD BLUEPRINT & SPEC MATRIX</span>
-                                    <h3 class="font-display text-2xl text-royal-950 tracking-wide leading-none">SHAH ENTERPRISE WORKS</h3>
+                                <div class="min-w-0">
+                                    <span class="text-[10px] sm:text-[11px] font-tech uppercase tracking-widest text-royal-600 font-bold block truncate">LIVE WORKSHOP FLOOR</span>
+                                    <h2 class="font-display text-2xl text-royal-950 tracking-wide leading-none truncate">SHAH ENTERPRISE WORKS</h2>
                                 </div>
                             </div>
-                            <span class="px-2.5 py-1 rounded-full bg-emerald-50 border border-emerald-200 text-emerald-700 text-xs font-tech font-bold">
+                            <span class="px-2.5 py-1 rounded-full bg-emerald-50 border border-emerald-200 text-emerald-700 text-[11px] font-tech font-bold whitespace-nowrap shrink-0">
                                 ● VERIFIED QUALITY
                             </span>
                         </div>
 
-                        <!-- Interactive Blueprint SVG Illustration in Royal Blue & White -->
-                        <div class="bg-royal-900 rounded-xl p-4 border border-royal-700 mb-5 relative">
-                            <svg viewBox="0 0 400 210" class="w-full h-44">
-                                <defs>
-                                    <pattern id="cadGrid" width="20" height="20" patternUnits="userSpaceOnUse">
-                                        <path d="M 20 0 L 0 0 0 20" fill="none" stroke="rgba(255,255,255,0.08)" stroke-width="1"/>
-                                    </pattern>
-                                </defs>
-                                <rect width="400" height="210" fill="url(#cadGrid)" />
-
-                                <!-- Industrial Shade Structure Diagram -->
-                                <polygon points="20,125 110,70 200,125" fill="rgba(56,189,248,0.12)" stroke="#38bdf8" stroke-width="2.5"/>
-                                <line x1="35" y1="125" x2="35" y2="180" stroke="#ffffff" stroke-width="3"/>
-                                <line x1="185" y1="125" x2="185" y2="180" stroke="#ffffff" stroke-width="3"/>
-                                <line x1="65" y1="98" x2="110" y2="125" stroke="#7dd3fc" stroke-width="1.5" stroke-dasharray="3,3"/>
-                                <line x1="155" y1="98" x2="110" y2="125" stroke="#7dd3fc" stroke-width="1.5" stroke-dasharray="3,3"/>
-                                <!-- Bracket Callout -->
-                                <rect x="31" y="122" width="12" height="12" fill="none" stroke="#ffffff" stroke-width="1.5"/>
-                                <text x="48" y="198" fill="#e0f2fe" font-size="10" font-family="monospace">SHADE & BRACKETS</text>
-
-                                <!-- High Mast & Monopole Tower Diagram -->
-                                <polygon points="275,180 287,32 297,32 309,180" fill="rgba(255,255,255,0.12)" stroke="#ffffff" stroke-width="2"/>
-                                <line x1="279" y1="148" x2="303" y2="118" stroke="#38bdf8" stroke-width="1.4"/>
-                                <line x1="305" y1="148" x2="281" y2="118" stroke="#38bdf8" stroke-width="1.4"/>
-                                <line x1="282" y1="108" x2="301" y2="78" stroke="#38bdf8" stroke-width="1.4"/>
-                                <line x1="301" y1="108" x2="282" y2="78" stroke="#38bdf8" stroke-width="1.4"/>
-                                <!-- High Mast Luminaire Ring -->
-                                <rect x="271" y="23" width="42" height="8" rx="2" fill="#38bdf8"/>
-                                <circle cx="292" cy="27" r="16" fill="none" stroke="#ffffff" stroke-dasharray="2,3" opacity="0.7"/>
-                                <text x="238" y="198" fill="#e0f2fe" font-size="10" font-family="monospace">HIGH MAST / MONOPOLE</text>
-                            </svg>
+                        <!-- Real Workshop Hero Photo -->
+                        <div onclick="openLightbox('workshop', 1)" class="relative rounded-xl overflow-hidden bg-royal-900 aspect-[16/10] mb-4 cursor-pointer group border border-slate-200">
+                            <img src="mig-welding-live.png" alt="SHAH ENTERPRISE Live MIG Welding on Heavy Brackets" loading="eager" class="w-full h-full object-cover object-[center_58%] group-hover:scale-105 transition duration-500">
+                            <div class="absolute inset-0 bg-gradient-to-t from-royal-950/85 via-royal-950/15 to-transparent"></div>
+                            <div class="absolute bottom-3 left-3 right-3 flex items-end justify-between gap-2 text-white">
+                                <div>
+                                    <span class="text-[10px] font-tech uppercase tracking-widest text-sky-300 font-bold block">IN-HOUSE PRODUCTION</span>
+                                    <p class="text-xs sm:text-sm font-bold leading-tight">Live MIG Welding & Heavy Brackets</p>
+                                </div>
+                                <span class="w-8 h-8 rounded-lg bg-white/20 backdrop-blur-sm flex items-center justify-center text-xs shrink-0">
+                                    <i class="fa-solid fa-expand"></i>
+                                </span>
+                            </div>
                         </div>
 
                         <!-- Rapid Highlight Bars -->
-                        <div class="space-y-2.5 text-xs">
-                            <div class="flex justify-between items-center bg-royal-50 p-3 rounded-lg border border-royal-100">
+                        <div class="space-y-2 text-xs">
+                            <div class="flex justify-between items-center gap-2 bg-royal-50 p-2.5 sm:p-3 rounded-lg border border-royal-100">
                                 <span class="text-slate-700 font-semibold"><i class="fa-solid fa-fire-burner text-royal-600 mr-2"></i>MIG & Structural Welding</span>
-                                <span class="font-tech font-bold text-royal-700">100% Load Tested</span>
+                                <span class="font-tech font-bold text-royal-700 whitespace-nowrap">100% Load Tested</span>
                             </div>
-                            <div class="flex justify-between items-center bg-royal-50 p-3 rounded-lg border border-royal-100">
+                            <div class="flex justify-between items-center gap-2 bg-royal-50 p-2.5 sm:p-3 rounded-lg border border-royal-100">
                                 <span class="text-slate-700 font-semibold"><i class="fa-solid fa-shapes text-royal-600 mr-2"></i>Job & All-Type Brackets</span>
-                                <span class="font-tech font-bold text-royal-700">Custom & Bulk Batches</span>
+                                <span class="font-tech font-bold text-royal-700 whitespace-nowrap">Custom & Bulk Batches</span>
                             </div>
-                            <div class="flex justify-between items-center bg-royal-50 p-3 rounded-lg border border-royal-100">
+                            <div class="flex justify-between items-center gap-2 bg-royal-50 p-2.5 sm:p-3 rounded-lg border border-royal-100">
                                 <span class="text-slate-700 font-semibold"><i class="fa-solid fa-compass-drafting text-royal-600 mr-2"></i>Heavy Industrial Alignment</span>
-                                <span class="font-tech font-bold text-royal-700">Zero-Error Precision</span>
+                                <span class="font-tech font-bold text-royal-700 whitespace-nowrap">Zero-Error Precision</span>
                             </div>
                         </div>
                     </div>
@@ -354,20 +316,20 @@
             </div>
 
             <!-- Key Counters Banner -->
-            <div class="grid grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6 mt-14 pt-10 border-t border-white/15">
-                <div class="bg-white/10 backdrop-blur-sm border border-white/20 p-5 rounded-xl text-center">
+            <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-6 mt-12 sm:mt-14 pt-8 sm:pt-10 border-t border-white/15">
+                <div class="bg-white/10 backdrop-blur-sm border border-white/20 p-4 sm:p-5 rounded-xl text-center">
                     <p class="font-display text-4xl sm:text-5xl font-bold text-sky-300">200+</p>
                     <p class="text-xs sm:text-sm text-blue-100 font-medium mt-1">Fabrication & Shade Projects</p>
                 </div>
-                <div class="bg-white/10 backdrop-blur-sm border border-white/20 p-5 rounded-xl text-center">
+                <div class="bg-white/10 backdrop-blur-sm border border-white/20 p-4 sm:p-5 rounded-xl text-center">
                     <p class="font-display text-4xl sm:text-5xl font-bold text-white">10,000+</p>
                     <p class="text-xs sm:text-sm text-blue-100 font-medium mt-1">Job & Mounting Brackets</p>
                 </div>
-                <div class="bg-white/10 backdrop-blur-sm border border-white/20 p-5 rounded-xl text-center">
+                <div class="bg-white/10 backdrop-blur-sm border border-white/20 p-4 sm:p-5 rounded-xl text-center">
                     <p class="font-display text-4xl sm:text-5xl font-bold text-sky-300">1000+</p>
                     <p class="text-xs sm:text-sm text-blue-100 font-medium mt-1">High Mast & Monopole Towers</p>
                 </div>
-                <div class="bg-white/10 backdrop-blur-sm border border-white/20 p-5 rounded-xl text-center">
+                <div class="bg-white/10 backdrop-blur-sm border border-white/20 p-4 sm:p-5 rounded-xl text-center">
                     <p class="font-display text-4xl sm:text-5xl font-bold text-white">100%</p>
                     <p class="text-xs sm:text-sm text-blue-100 font-medium mt-1">MIG Welding & Alignment Precision</p>
                 </div>
@@ -376,8 +338,8 @@
     </section>
 
     <!-- 8 CORE SERVICES SECTION -->
-    <section id="services" class="py-20 max-w-7xl mx-auto px-4 sm:px-8 light-grid-bg">
-        <div class="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-6">
+    <section id="services" class="py-16 sm:py-20 max-w-7xl mx-auto px-4 sm:px-8 light-grid-bg scroll-mt-20">
+        <div class="flex flex-col md:flex-row md:items-end justify-between mb-10 sm:mb-12 gap-4 sm:gap-6">
             <div>
                 <span class="text-royal-600 font-tech uppercase tracking-widest text-sm font-bold block mb-2">
                     // OUR CORE ENGINEERING CAPABILITIES (हमारी 8 मुख्य सेवाएं)
@@ -391,16 +353,13 @@
             </p>
         </div>
 
-        <!-- Services Grid (8 Core Specializations) -->
-        <div id="servicesGrid" class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
-            <!-- Populated dynamically via JS -->
-        </div>
+        <div id="servicesGrid" class="grid sm:grid-cols-2 lg:grid-cols-4 gap-5 sm:gap-6"></div>
     </section>
 
     <!-- SPECIAL SPOTLIGHT: BRACKETS, HIGH MAST & MONOPOLES -->
-    <section id="brackets-towers" class="py-20 bg-royal-900 text-white border-y border-royal-800">
+    <section id="brackets-towers" class="py-16 sm:py-20 bg-royal-900 text-white border-y border-royal-800 scroll-mt-20">
         <div class="max-w-7xl mx-auto px-4 sm:px-8">
-            <div class="text-center max-w-3xl mx-auto mb-14">
+            <div class="text-center max-w-3xl mx-auto mb-12 sm:mb-14">
                 <span class="text-sky-400 font-tech uppercase tracking-widest text-sm font-bold">
                     // HEAVY TOWERS & PRECISION MOUNTING HARDWARE
                 </span>
@@ -412,15 +371,15 @@
                 </p>
             </div>
 
-            <div class="grid lg:grid-cols-2 gap-8">
-                <!-- Spotlight 1: Job Brackets & All Type Brackets -->
+            <div class="grid lg:grid-cols-2 gap-6 sm:gap-8">
+                <!-- Spotlight 1 -->
                 <div class="bg-white text-slate-900 rounded-2xl p-6 sm:p-8 flex flex-col justify-between shadow-xl border-t-4 border-t-sky-400">
                     <div>
                         <div class="flex items-center justify-between mb-4">
                             <span class="px-3 py-1 rounded-full bg-royal-50 text-royal-700 border border-royal-100 font-tech text-xs font-bold uppercase">
                                 Custom & Batch Production
                             </span>
-                            <div class="w-10 h-10 rounded-lg bg-royal-600 text-white flex items-center justify-center">
+                            <div class="w-10 h-10 rounded-lg bg-royal-600 text-white flex items-center justify-center shrink-0">
                                 <i class="fa-solid fa-screwdriver-wrench"></i>
                             </div>
                         </div>
@@ -430,7 +389,7 @@
                         <p class="text-slate-600 text-sm leading-relaxed mb-6">
                             We manufacture heavy-load industrial brackets tailored to your exact drawing or sample job using CNC profiling, hydraulic pressing, and deep-penetration MIG welding.
                         </p>
-                        <div class="grid grid-cols-2 gap-3 mb-6 text-xs">
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 mb-6 text-xs">
                             <div class="bg-slate-50 p-3.5 rounded-xl border border-slate-200">
                                 <span class="text-royal-700 font-bold block">L-Type & U-Type Brackets</span>
                                 <span class="text-slate-500">Heavy structural support</span>
@@ -449,19 +408,19 @@
                             </div>
                         </div>
                     </div>
-                    <button onclick="selectServiceForQuote('Custom Job Brackets')" class="w-full py-3.5 rounded-xl bg-royal-600 hover:bg-royal-700 text-white font-bold text-sm shadow transition">
+                    <button type="button" onclick="selectServiceForQuote('Custom Job Brackets')" class="w-full py-3.5 rounded-xl bg-royal-600 hover:bg-royal-700 text-white font-bold text-sm shadow transition">
                         Get Quote for Custom Brackets <i class="fa-solid fa-arrow-right ml-1"></i>
                     </button>
                 </div>
 
-                <!-- Spotlight 2: High Mast Tower, Monopole & Shade Structure -->
+                <!-- Spotlight 2 -->
                 <div class="bg-white text-slate-900 rounded-2xl p-6 sm:p-8 flex flex-col justify-between shadow-xl border-t-4 border-t-royal-500">
                     <div>
                         <div class="flex items-center justify-between mb-4">
                             <span class="px-3 py-1 rounded-full bg-royal-50 text-royal-700 border border-royal-100 font-tech text-xs font-bold uppercase">
                                 Heavy Structural Engineering
                             </span>
-                            <div class="w-10 h-10 rounded-lg bg-royal-600 text-white flex items-center justify-center">
+                            <div class="w-10 h-10 rounded-lg bg-royal-600 text-white flex items-center justify-center shrink-0">
                                 <i class="fa-solid fa-tower-observation"></i>
                             </div>
                         </div>
@@ -471,9 +430,9 @@
                         <p class="text-slate-600 text-sm leading-relaxed mb-6">
                             Engineered for high wind-load zones. Our polygonal High Mast Towers, single-shaft Monopoles, and expansive Factory Shade Structures are fabricated with precision alignment.
                         </p>
-                        <div class="grid grid-cols-2 gap-3 mb-6 text-xs">
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 mb-6 text-xs">
                             <div class="bg-slate-50 p-3.5 rounded-xl border border-slate-200">
-                                <span class="text-royal-700 font-bold block">12m to 30m+ High Mast</span>
+                                <span class="text-royal-700 font-bold block">12m to 60m+ High Mast</span>
                                 <span class="text-slate-500">Stadium, Highway & Yard lighting</span>
                             </div>
                             <div class="bg-slate-50 p-3.5 rounded-xl border border-slate-200">
@@ -490,7 +449,7 @@
                             </div>
                         </div>
                     </div>
-                    <button onclick="selectServiceForQuote('High Mast Lighting Towers')" class="w-full py-3.5 rounded-xl bg-royal-600 hover:bg-royal-700 text-white font-bold text-sm shadow transition">
+                    <button type="button" onclick="selectServiceForQuote('High Mast Lighting Towers')" class="w-full py-3.5 rounded-xl bg-royal-600 hover:bg-royal-700 text-white font-bold text-sm shadow transition">
                         Get Quote for Tower / Shade Project <i class="fa-solid fa-arrow-right ml-1"></i>
                     </button>
                 </div>
@@ -498,8 +457,8 @@
         </div>
     </section>
 
-    <!-- FILTERABLE COMPLETED PROJECTS PORTFOLIO -->
-    <section id="projects" class="py-20 max-w-7xl mx-auto px-4 sm:px-8">
+    <!-- FILTERABLE COMPLETED PROJECTS PORTFOLIO (WITH PHOTOS) -->
+    <section id="projects" class="py-16 sm:py-20 max-w-7xl mx-auto px-4 sm:px-8 scroll-mt-20">
         <div class="flex flex-col md:flex-row md:items-end justify-between mb-10 gap-6">
             <div>
                 <span class="text-royal-600 font-tech uppercase tracking-widest text-sm font-bold block mb-2">
@@ -512,24 +471,42 @@
 
             <!-- Filter Buttons -->
             <div class="flex flex-wrap gap-2">
-                <button onclick="filterProjects('all')" class="proj-filter px-4 py-2 rounded-lg text-xs font-tech font-bold uppercase tracking-wider bg-royal-600 text-white shadow transition" data-filter="all">All Works</button>
-                <button onclick="filterProjects('towers')" class="proj-filter px-4 py-2 rounded-lg text-xs font-tech font-bold uppercase tracking-wider bg-white text-slate-700 border border-slate-200 hover:border-royal-500 transition" data-filter="towers">High Mast & Monopole</button>
-                <button onclick="filterProjects('shades')" class="proj-filter px-4 py-2 rounded-lg text-xs font-tech font-bold uppercase tracking-wider bg-white text-slate-700 border border-slate-200 hover:border-royal-500 transition" data-filter="shades">Shade Structures</button>
-                <button onclick="filterProjects('brackets')" class="proj-filter px-4 py-2 rounded-lg text-xs font-tech font-bold uppercase tracking-wider bg-white text-slate-700 border border-slate-200 hover:border-royal-500 transition" data-filter="brackets">MIG Welding & Brackets</button>
-                <button onclick="filterProjects('alignment')" class="proj-filter px-4 py-2 rounded-lg text-xs font-tech font-bold uppercase tracking-wider bg-white text-slate-700 border border-slate-200 hover:border-royal-500 transition" data-filter="alignment">Heavy Alignment</button>
+                <button type="button" onclick="filterProjects('all')" class="proj-filter px-4 py-2 rounded-lg text-xs font-tech font-bold uppercase tracking-wider bg-royal-600 text-white shadow transition" data-filter="all">All Works</button>
+                <button type="button" onclick="filterProjects('towers')" class="proj-filter px-4 py-2 rounded-lg text-xs font-tech font-bold uppercase tracking-wider bg-white text-slate-700 border border-slate-200 hover:border-royal-500 transition" data-filter="towers">High Mast & Monopole</button>
+                <button type="button" onclick="filterProjects('shades')" class="proj-filter px-4 py-2 rounded-lg text-xs font-tech font-bold uppercase tracking-wider bg-white text-slate-700 border border-slate-200 hover:border-royal-500 transition" data-filter="shades">Shade Structures</button>
+                <button type="button" onclick="filterProjects('brackets')" class="proj-filter px-4 py-2 rounded-lg text-xs font-tech font-bold uppercase tracking-wider bg-white text-slate-700 border border-slate-200 hover:border-royal-500 transition" data-filter="brackets">MIG Welding & Brackets</button>
+                <button type="button" onclick="filterProjects('alignment')" class="proj-filter px-4 py-2 rounded-lg text-xs font-tech font-bold uppercase tracking-wider bg-white text-slate-700 border border-slate-200 hover:border-royal-500 transition" data-filter="alignment">Heavy Alignment</button>
             </div>
         </div>
 
-        <!-- Project Cards Grid -->
-        <div id="projectsGrid" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
-            <!-- Populated via JS -->
+        <div id="projectsGrid" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6"></div>
+    </section>
+
+    <!-- LIVE WORKSHOP & TEAM GALLERY (REAL WORKSHOP PHOTOS) -->
+    <section id="workshop" class="py-16 sm:py-20 bg-royal-950 text-white border-y border-royal-800 scroll-mt-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-8">
+            <div class="flex flex-col md:flex-row md:items-end justify-between mb-10 gap-4">
+                <div>
+                    <span class="text-sky-400 font-tech uppercase tracking-widest text-sm font-bold block mb-2">
+                        // IN-HOUSE PRODUCTION & SKILLED TEAM (हमारा वर्कशॉप)
+                    </span>
+                    <h2 class="font-display text-4xl sm:text-5xl font-bold text-white uppercase">
+                        LIVE WORKSHOP & BRACKET WELDING GALLERY
+                    </h2>
+                </div>
+                <p class="text-blue-200 text-xs sm:text-sm max-w-md">
+                    Real photos from our fabrication bays showing heavy bent brackets, continuous wire MIG welding, and our uniformed technical team. Tap any photo to view full-screen.
+                </p>
+            </div>
+
+            <div id="workshopGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-4 sm:gap-5"></div>
         </div>
     </section>
 
     <!-- QUALITY, MIG WELDING & ALIGNMENT STANDARDS -->
-    <section id="quality" class="py-20 bg-royal-50/70 border-y border-blue-100">
+    <section id="quality" class="py-16 sm:py-20 bg-royal-50/70 border-b border-blue-100 scroll-mt-20">
         <div class="max-w-7xl mx-auto px-4 sm:px-8">
-            <div class="text-center max-w-3xl mx-auto mb-14">
+            <div class="text-center max-w-3xl mx-auto mb-12 sm:mb-14">
                 <span class="text-royal-600 font-tech uppercase tracking-widest text-sm font-bold">
                     // WHY INDUSTRIES TRUST SHAH ENTERPRISE
                 </span>
@@ -582,9 +559,9 @@
         </div>
     </section>
 
-    <!-- INTERACTIVE "GET WORK QUOTE" SECTION WITH LIVE PREVIEW & REFERENCE ID -->
-    <section id="contact" class="py-20 max-w-7xl mx-auto px-4 sm:px-8">
-        <div class="grid lg:grid-cols-12 gap-10 items-start">
+    <!-- INTERACTIVE "GET WORK QUOTE" SECTION -->
+    <section id="contact" class="py-16 sm:py-20 max-w-7xl mx-auto px-4 sm:px-8 scroll-mt-20">
+        <div class="grid lg:grid-cols-12 gap-8 sm:gap-10 items-start">
             <!-- Left Info & Live Quote Preview Column -->
             <div class="lg:col-span-5 space-y-6">
                 <div>
@@ -601,13 +578,13 @@
 
                 <!-- Live Quote Message Preview Card -->
                 <div class="bg-royal-950 text-white rounded-2xl p-5 border border-royal-800 shadow-lg">
-                    <div class="flex items-center justify-between border-b border-royal-800 pb-3 mb-3">
+                    <div class="flex items-center justify-between gap-2 border-b border-royal-800 pb-3 mb-3">
                         <span class="text-xs font-tech uppercase tracking-wider text-sky-400 font-bold flex items-center gap-1.5">
                             <i class="fa-brands fa-whatsapp text-emerald-400 text-sm"></i> Live Quote Message Preview
                         </span>
-                        <span class="text-[11px] bg-white/10 px-2 py-0.5 rounded text-blue-200 font-mono">Auto-Formatted</span>
+                        <span class="text-[11px] bg-white/10 px-2 py-0.5 rounded text-blue-200 font-mono shrink-0">Auto-Formatted</span>
                     </div>
-                    <pre id="liveQuotePreview" class="text-xs text-blue-100 whitespace-pre-wrap font-mono leading-relaxed bg-royal-900/90 p-3.5 rounded-xl border border-royal-800"></pre>
+                    <pre id="liveQuotePreview" class="text-xs text-blue-100 whitespace-pre-wrap break-words font-mono leading-relaxed bg-royal-900/90 p-3.5 rounded-xl border border-royal-800"></pre>
                 </div>
 
                 <!-- Contact Info Cards -->
@@ -626,9 +603,13 @@
                         <div class="w-10 h-10 rounded-lg bg-royal-50 text-royal-600 flex items-center justify-center shrink-0">
                             <i class="fa-solid fa-phone-volume"></i>
                         </div>
-                        <div>
+                        <div class="min-w-0">
                             <h4 class="font-bold text-royal-950 text-sm">Direct Helpline & WhatsApp</h4>
-                            <p class="text-slate-700 text-xs mt-0.5 font-mono font-semibold">+91 98765 43210 • info@shahenterprise.in</p>
+                            <p class="text-slate-700 text-xs mt-0.5 font-mono font-semibold break-all">
+                                <a href="tel:+918141824176" class="hover:text-royal-600 transition">+91 81418 24176</a>
+                                <span class="text-slate-400 mx-1">•</span>
+                                <a href="mailto:shahenterprisesshah24@gmail.com" class="hover:text-royal-600 transition">shahenterprisesshah24@gmail.com</a>
+                            </p>
                         </div>
                     </div>
                 </div>
@@ -636,7 +617,7 @@
 
             <!-- Right Form Column -->
             <div class="lg:col-span-7">
-                <div class="card-corporate rounded-2xl p-6 sm:p-8 border-2 border-royal-100 relative overflow-hidden">
+                <div class="card-corporate rounded-2xl p-5 sm:p-8 border-2 border-royal-100 relative overflow-hidden">
                     <div class="h-2 w-full bg-gradient-to-r from-royal-800 via-royal-600 to-sky-400 absolute top-0 left-0"></div>
 
                     <div class="flex flex-wrap items-center justify-between gap-2 mb-6 mt-1">
@@ -652,18 +633,18 @@
                     <form id="quoteForm" onsubmit="handleWhatsAppSubmit(event)" class="space-y-4">
                         <div class="grid sm:grid-cols-2 gap-4">
                             <div>
-                                <label class="block text-xs font-tech uppercase tracking-wider text-slate-700 font-bold mb-1.5">Your Name / Company Name *</label>
+                                <label for="clientName" class="block text-xs font-tech uppercase tracking-wider text-slate-700 font-bold mb-1.5">Your Name / Company Name *</label>
                                 <input type="text" id="clientName" oninput="updateLivePreview()" required placeholder="e.g. Rajesh Patel / Apex Infra" class="w-full bg-slate-50 border border-slate-300 focus:border-royal-600 focus:bg-white rounded-xl px-4 py-3 text-sm text-slate-900 outline-none transition">
                             </div>
                             <div>
-                                <label class="block text-xs font-tech uppercase tracking-wider text-slate-700 font-bold mb-1.5">Phone / WhatsApp Number *</label>
+                                <label for="clientPhone" class="block text-xs font-tech uppercase tracking-wider text-slate-700 font-bold mb-1.5">Phone / WhatsApp Number *</label>
                                 <input type="tel" id="clientPhone" oninput="updateLivePreview()" required placeholder="+91 98XXX XXXXX" class="w-full bg-slate-50 border border-slate-300 focus:border-royal-600 focus:bg-white rounded-xl px-4 py-3 text-sm text-slate-900 outline-none transition">
                             </div>
                         </div>
 
                         <div class="grid sm:grid-cols-2 gap-4">
                             <div>
-                                <label class="block text-xs font-tech uppercase tracking-wider text-slate-700 font-bold mb-1.5">Select Service Specialization *</label>
+                                <label for="serviceType" class="block text-xs font-tech uppercase tracking-wider text-slate-700 font-bold mb-1.5">Select Service Specialization *</label>
                                 <select id="serviceType" onchange="updateLivePreview()" required class="w-full bg-slate-50 border border-slate-300 focus:border-royal-600 focus:bg-white rounded-xl px-4 py-3 text-sm text-slate-900 font-medium outline-none transition">
                                     <option value="Heavy Structural Fabrication">1. Heavy Structural Fabrication (हैवी फैब्रिकेशन)</option>
                                     <option value="Precision MIG Welding">2. Precision MIG Welding (MIG वेल्डिंग)</option>
@@ -676,7 +657,7 @@
                                 </select>
                             </div>
                             <div>
-                                <label class="block text-xs font-tech uppercase tracking-wider text-slate-700 font-bold mb-1.5">Estimated Order Scale / Quantity</label>
+                                <label for="projectScale" class="block text-xs font-tech uppercase tracking-wider text-slate-700 font-bold mb-1.5">Estimated Order Scale / Quantity</label>
                                 <select id="projectScale" onchange="updateLivePreview()" class="w-full bg-slate-50 border border-slate-300 focus:border-royal-600 focus:bg-white rounded-xl px-4 py-3 text-sm text-slate-900 outline-none transition">
                                     <option value="Custom Job / Sample Batch">Custom Job / Sample Batch</option>
                                     <option value="Bulk Bracket / Production Order">Bulk Bracket / Production Order</option>
@@ -687,8 +668,8 @@
                         </div>
 
                         <div>
-                            <label class="block text-xs font-tech uppercase tracking-wider text-slate-700 font-bold mb-1.5">Technical Details / Size / Drawing Notes</label>
-                            <textarea id="projectDetails" oninput="updateLivePreview()" rows="3" placeholder="Mention height (e.g. 20m High Mast), sq.ft area (for Shade Structure), bracket plate thickness in mm, or alignment details..." class="w-full bg-slate-50 border border-slate-300 focus:border-royal-600 focus:bg-white rounded-xl px-4 py-3 text-sm text-slate-900 outline-none transition"></textarea>
+                            <label for="projectDetails" class="block text-xs font-tech uppercase tracking-wider text-slate-700 font-bold mb-1.5">Technical Details / Size / Drawing Notes</label>
+                            <textarea id="projectDetails" oninput="updateLivePreview()" rows="3" placeholder="Mention height (e.g. 30m/60m High Mast), sq.ft area (for Shade Structure), bracket plate thickness in mm, or alignment details..." class="w-full bg-slate-50 border border-slate-300 focus:border-royal-600 focus:bg-white rounded-xl px-4 py-3 text-sm text-slate-900 outline-none transition"></textarea>
                         </div>
 
                         <!-- Form Action Buttons -->
@@ -705,8 +686,8 @@
                     </form>
 
                     <!-- Instant Reference ID Confirmation Box -->
-                    <div id="formFeedback" class="hidden mt-5 p-5 rounded-xl bg-royal-50 border-2 border-royal-500 text-royal-950">
-                        <div class="flex items-start justify-between">
+                    <div id="formFeedback" class="hidden mt-5 p-4 sm:p-5 rounded-xl bg-royal-50 border-2 border-royal-500 text-royal-950">
+                        <div class="flex items-start justify-between gap-2">
                             <div class="flex items-center gap-3">
                                 <div class="w-10 h-10 rounded-full bg-royal-600 text-white flex items-center justify-center shrink-0">
                                     <i class="fa-solid fa-check"></i>
@@ -717,7 +698,7 @@
                                     <p id="feedbackText" class="text-xs text-slate-600 mt-0.5">Your structured inquiry has been prepared for SHAH ENTERPRISE.</p>
                                 </div>
                             </div>
-                            <button onclick="document.getElementById('formFeedback').classList.add('hidden')" class="text-slate-400 hover:text-royal-800 font-bold">✕</button>
+                            <button type="button" onclick="document.getElementById('formFeedback').classList.add('hidden')" aria-label="Close notification" class="text-slate-400 hover:text-royal-800 font-bold px-1">✕</button>
                         </div>
                     </div>
                 </div>
@@ -725,43 +706,67 @@
         </div>
     </section>
 
-    <!-- SERVICE SPECIFICATION MODAL (Blue & White Theme) -->
-    <div id="specModal" class="fixed inset-0 z-50 hidden bg-royal-950/75 backdrop-blur-sm flex items-center justify-center p-4">
-        <div class="bg-white max-w-xl w-full rounded-2xl p-6 sm:p-8 border-2 border-royal-500 shadow-2xl relative">
-            <button onclick="closeModal()" class="absolute top-4 right-4 w-9 h-9 rounded-lg bg-slate-100 text-slate-600 hover:bg-royal-600 hover:text-white flex items-center justify-center transition">
+    <!-- SERVICE SPECIFICATION MODAL -->
+    <div id="specModal" onclick="if (event.target === this) closeModal()" class="fixed inset-0 z-50 hidden bg-royal-950/75 backdrop-blur-sm flex items-center justify-center p-4" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+        <div class="bg-white max-w-xl w-full max-h-[90vh] overflow-y-auto rounded-2xl p-6 sm:p-8 border-2 border-royal-500 shadow-2xl relative">
+            <button type="button" onclick="closeModal()" aria-label="Close modal" class="absolute top-4 right-4 w-9 h-9 rounded-lg bg-slate-100 text-slate-600 hover:bg-royal-600 hover:text-white flex items-center justify-center transition">
                 <i class="fa-solid fa-xmark text-lg"></i>
             </button>
             <span id="modalBadge" class="px-3 py-1 rounded-full bg-royal-50 text-royal-700 border border-royal-200 font-tech text-xs font-bold uppercase">SPECIALIZATION</span>
-            <h3 id="modalTitle" class="font-display text-3xl sm:text-4xl text-royal-950 font-bold mt-2">Service Title</h3>
+            <h3 id="modalTitle" class="font-display text-3xl sm:text-4xl text-royal-950 font-bold mt-2 pr-8">Service Title</h3>
             <p id="modalHindi" class="text-xs text-royal-600 font-bold mb-3"></p>
             <p id="modalDesc" class="text-slate-600 text-sm leading-relaxed mb-5"></p>
-            
+
             <div class="bg-slate-50 p-4 rounded-xl border border-slate-200 mb-6">
                 <h4 class="text-xs font-tech uppercase tracking-wider text-royal-700 font-bold mb-2.5">Technical Capabilities & Key Applications:</h4>
                 <ul id="modalSpecs" class="space-y-2 text-xs text-slate-700 font-medium"></ul>
             </div>
 
-            <div class="flex gap-3">
-                <button id="modalQuoteBtn" class="flex-1 bg-royal-600 hover:bg-royal-700 text-white font-bold py-3.5 rounded-xl text-sm shadow transition">
+            <div class="flex flex-col sm:flex-row gap-3">
+                <button type="button" id="modalQuoteBtn" class="flex-1 bg-royal-600 hover:bg-royal-700 text-white font-bold py-3.5 rounded-xl text-sm shadow transition">
                     Get Quote for This Service <i class="fa-solid fa-arrow-right ml-1"></i>
                 </button>
-                <button onclick="closeModal()" class="px-5 py-3.5 rounded-xl bg-slate-100 text-slate-700 hover:bg-slate-200 text-sm font-semibold">
+                <button type="button" onclick="closeModal()" class="px-5 py-3.5 rounded-xl bg-slate-100 text-slate-700 hover:bg-slate-200 text-sm font-semibold">
                     Close
                 </button>
             </div>
         </div>
     </div>
 
-    <!-- FOOTER (Deep Royal Blue & Crisp White) -->
+    <!-- FULL-SCREEN IMAGE LIGHTBOX MODAL -->
+    <div id="lightboxModal" onclick="if (event.target === this) closeLightbox()" class="fixed inset-0 z-50 hidden bg-royal-950/92 backdrop-blur-md flex items-center justify-center p-3 sm:p-6" role="dialog" aria-modal="true" aria-label="Image Viewer">
+        <button type="button" onclick="closeLightbox()" aria-label="Close image viewer" class="absolute top-4 right-4 w-10 h-10 rounded-full bg-white/15 hover:bg-white hover:text-royal-950 text-white flex items-center justify-center transition z-10">
+            <i class="fa-solid fa-xmark text-lg"></i>
+        </button>
+
+        <button type="button" onclick="navigateLightbox(-1)" aria-label="Previous image" class="absolute left-3 sm:left-6 top-1/2 -translate-y-1/2 w-10 h-10 sm:w-12 sm:h-12 rounded-full bg-white/15 hover:bg-royal-600 text-white flex items-center justify-center transition z-10">
+            <i class="fa-solid fa-chevron-left"></i>
+        </button>
+
+        <div class="max-w-4xl w-full flex flex-col items-center">
+            <img id="lightboxImg" src="" alt="" class="max-h-[76vh] w-auto max-w-full rounded-xl shadow-2xl border border-white/15 object-contain bg-black">
+            <div class="text-center mt-4 px-4">
+                <span id="lightboxTag" class="inline-block px-2.5 py-0.5 rounded bg-royal-600 text-white text-[11px] font-tech font-bold uppercase tracking-wider mb-1"></span>
+                <h4 id="lightboxTitle" class="font-display text-2xl sm:text-3xl text-white tracking-wide"></h4>
+                <p id="lightboxDesc" class="text-xs sm:text-sm text-blue-200 mt-0.5"></p>
+            </div>
+        </div>
+
+        <button type="button" onclick="navigateLightbox(1)" aria-label="Next image" class="absolute right-3 sm:right-6 top-1/2 -translate-y-1/2 w-10 h-10 sm:w-12 sm:h-12 rounded-full bg-white/15 hover:bg-royal-600 text-white flex items-center justify-center transition z-10">
+            <i class="fa-solid fa-chevron-right"></i>
+        </button>
+    </div>
+
+    <!-- FOOTER -->
     <footer class="bg-royal-950 text-white border-t border-royal-800 pt-14 pb-8 text-sm">
         <div class="max-w-7xl mx-auto px-4 sm:px-8">
             <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-10 pb-12 border-b border-royal-800">
                 <!-- Col 1: Brand -->
                 <div class="space-y-4">
                     <div class="flex items-center gap-3">
-                        <div class="se-logo-badge w-12 h-12 rounded-xl shrink-0">
-                            <div class="se-logo-inner rounded-[10px]">
-                                <img src="logo.png" alt="SHAH ENTERPRISE Logo" class="se-logo-emblem">
+                        <div class="se-logo-badge w-11 h-11 rounded-xl shrink-0">
+                            <div class="se-logo-inner rounded-[9px]">
+                                <img src="./logo_1.png" alt="SHAH ENTERPRISE Logo" width="44" height="44" loading="lazy" class="se-logo-img">
                             </div>
                         </div>
                         <span class="font-display text-3xl font-bold tracking-wider text-white">SHAH <span class="text-sky-400">ENTERPRISE</span></span>
@@ -809,21 +814,21 @@
                 </div>
             </div>
 
-            <!-- Bottom Copyright & Developer Credit -->
-            <div class="pt-6 flex flex-col sm:flex-row items-center justify-between text-xs text-blue-300 gap-4">
+            <div class="pt-6 flex flex-col sm:flex-row items-center justify-between text-xs text-blue-300 gap-4 text-center sm:text-left">
                 <p>© <span id="yearSpan">2026</span> <strong class="text-white">SHAH ENTERPRISE (शाह एंटरप्राइज)</strong>. All Rights Reserved.</p>
-                <p>
-                    Designed & Engineered in Blue & White Corporate Theme for <span class="text-sky-300 font-semibold">SHAH ENTERPRISE</span>
-                </p>
+                <p>Designed & Engineered in Blue & White Corporate Theme for <span class="text-sky-300 font-semibold">SHAH ENTERPRISE</span></p>
             </div>
         </div>
     </footer>
 
     <!-- JAVASCRIPT LOGIC -->
     <script>
-        document.getElementById('yearSpan').textContent = new Date().getFullYear();
+        const SITE_CONFIG = {
+            whatsappNumber: '918141824176',
+            emailAddress: 'shahenterprisesshah24@gmail.com'
+        };
 
-        // All 8 Core Specializations Data
+        // 8 Core Specializations Data
         const servicesData = [
             {
                 id: 'fabrication',
@@ -909,7 +914,7 @@
                 badge: '12m to 60m+ Height',
                 shortDesc: 'Polygonal & lattice High Mast Lighting Towers with lantern rings, winch systems, foundation bolts, and crane erection.',
                 specs: [
-                    '12m, 16m, 20m, 25m & 30m Polygonal Tapered High Masts',
+                    '12m, 16m, 20m, 30m up to 60m+ Polygonal Tapered High Masts',
                     'Heavy wind-load engineering with hot-dip galvanization',
                     'Winch & stainless wire-rope lowering/raising luminaire ring',
                     'For Highways, Ports, Railway Yards, Stadiums & Plazas'
@@ -947,11 +952,105 @@
             }
         ];
 
-        // Render 8 Services Cards
+        // Portfolio Projects Data (With Photos)
+        const projectsData = [
+            {
+                title: '64-Meter High Mast Lighting Tower Installation',
+                category: 'towers',
+                catLabel: 'High Mast Lighting Towers',
+                specs: 'Polygonal Galvanized Mast • 12 LED Floodlight Ring • Foundation Alignment',
+                location: 'Mundra Solar Technospark Pvt Ltd & Multiple Locations',
+                image: 'high-mast.png',
+                imgPos: 'object-center'
+            },
+            {
+                title: '18,000 Sq.Ft. Factory Shade Structure & Truss Roof',
+                category: 'shades',
+                catLabel: 'Industrial Shade Structures',
+                specs: 'Heavy I-Beam Columns • Tubular Roof Trusses • Galvalume Sheet Cladding',
+                location: 'Ahmedabad',
+                image: 'shade-structure.png',
+                imgPos: 'object-center'
+            },
+            {
+                title: '5,000+ Heavy-Duty Cantilever & Job Brackets',
+                category: 'brackets',
+                catLabel: 'Custom Job Brackets',
+                specs: '8mm & 10mm MS Plate • High-Penetration MIG Welding • Slotted Mounting',
+                location: 'Multiple Locations',
+                image: 'brackets-stack.png',
+                imgPos: 'object-[center_62%]'
+            },
+            {
+                title: '30m Telecom & Smart-Surveillance Monopole Structure',
+                category: 'towers',
+                catLabel: 'Telecom & Power Monopoles',
+                specs: 'Octagonal Single Shaft • Flanged Joint Assembly • Zero-Tilt Plumb Alignment',
+                location: 'Multiple Locations in Gujarat',
+                image: 'monopole.png',
+                imgPos: 'object-center'
+            },
+            {
+                title: 'High-Penetration MIG Welding on Heavy Brackets',
+                category: 'brackets',
+                catLabel: 'Precision MIG Welding',
+                specs: 'Continuous Wire MIG/MAG Welding • Heavy Tubular & Gusseted Brackets',
+                location: 'Shah Enterprise Fabrication Unit',
+                image: 'mig-welding-live.png',
+                imgPos: 'object-[center_58%]'
+            },
+            {
+                title: 'EOT Crane Gantry Girder & Heavy Column Alignment',
+                category: 'alignment',
+                catLabel: 'Heavy Machinery & Structural Alignment',
+                specs: 'Structural Plumb Leveling • Base-Plate Alignment & Precision Welding',
+                location: 'Industrial Engineering Units, Gujarat',
+                image: 'heavy-alignment.png',
+                imgPos: 'object-center'
+            }
+        ];
+
+        // Real Workshop & Team Gallery Photos
+        const workshopPhotos = [
+            {
+                image: 'brackets-stack.png',
+                tag: 'Job Brackets',
+                title: 'Stacked Heavy Bent MS Brackets',
+                desc: 'Precision bent thick-plate MS brackets ready for MIG assembly in our workshop.'
+            },
+            {
+                image: 'mig-welding-live.png',
+                tag: 'MIG Welding',
+                title: 'Live High-Penetration MIG Welding',
+                desc: 'Continuous-wire MIG welding on heavy structural mounting brackets.'
+            },
+            {
+                image: 'mig-arc-closeup.png',
+                tag: 'Weld Precision',
+                title: 'CO2 Shielded MIG Arc Fabrication',
+                desc: 'Close-up of clean, deep-penetration structural weld beads on heavy brackets.'
+            },
+            {
+                image: 'workshop-floor.png',
+                tag: 'Batch Capacity',
+                title: 'Multi-Bay Welding Production Floor',
+                desc: 'Multiple active MIG welding stations executing bulk industrial bracket orders.'
+            },
+            {
+                image: 'team-brackets.png',
+                tag: 'Our Team',
+                title: 'Skilled Fabrication Team & Finished Jobs',
+                desc: 'Our uniformed technicians inspecting finished heavy-duty welded brackets.'
+            }
+        ];
+
+        let activeLightboxList = [];
+        let activeLightboxIndex = 0;
+
         function renderServices() {
             const grid = document.getElementById('servicesGrid');
             grid.innerHTML = servicesData.map(service => `
-                <div class="card-corporate rounded-2xl p-6 flex flex-col justify-between group relative overflow-hidden">
+                <article class="card-corporate rounded-2xl p-6 flex flex-col justify-between group relative overflow-hidden">
                     <div>
                         <div class="flex items-center justify-between mb-4">
                             <div class="w-12 h-12 rounded-xl bg-royal-50 border border-royal-100 flex items-center justify-center text-royal-600 text-xl group-hover:bg-royal-600 group-hover:text-white transition shadow-sm">
@@ -964,88 +1063,124 @@
                         <p class="text-xs text-royal-600 font-semibold mb-3">${service.hindiTitle}</p>
                         <p class="text-slate-600 text-xs sm:text-sm leading-relaxed mb-5">${service.shortDesc}</p>
                     </div>
-
                     <div class="pt-4 border-t border-slate-100 flex items-center justify-between gap-2">
-                        <button onclick="openSpecModal('${service.id}')" class="text-xs font-tech font-bold uppercase tracking-wider text-slate-600 hover:text-royal-600 transition flex items-center gap-1">
+                        <button type="button" onclick="openSpecModal('${service.id}')" class="text-xs font-tech font-bold uppercase tracking-wider text-slate-600 hover:text-royal-600 transition flex items-center gap-1">
                             <i class="fa-solid fa-circle-info text-royal-500"></i> View Specs
                         </button>
-                        <button onclick="selectServiceForQuote('${service.title}')" class="px-3.5 py-2 rounded-lg bg-royal-50 hover:bg-royal-600 text-royal-700 hover:text-white font-bold text-xs transition">
+                        <button type="button" onclick="selectServiceForQuote('${service.title}')" class="px-3.5 py-2 rounded-lg bg-royal-50 hover:bg-royal-600 text-royal-700 hover:text-white font-bold text-xs transition">
                             Get Quote <i class="fa-solid fa-arrow-right ml-1"></i>
                         </button>
                     </div>
-                </div>
+                </article>
             `).join('');
         }
-
-        // Portfolio Projects Data
-        const projectsData = [
-            {
-                title: '64-Meter High Mast Lighting Tower Installation',
-                category: 'towers',
-                catLabel: 'High Mast Lighting Towers',
-                specs: 'Polygonal Galvanized Mast • 12 LED Floodlight Ring • Foundation Alignment',
-                location: 'Mundra Solar Technospark Pvt Ltd and Multiple Locations'
-            },
-            {
-                title: '18,000 Sq.Ft. Factory Shade Structure & Truss Roof',
-                category: 'shades',
-                catLabel: 'Industrial Shade Structures',
-                specs: 'Heavy I-Beam Columns • Tubular Roof Trusses • Galvalume Sheet Cladding',
-                location: 'Ahmedabad'
-            },
-            {
-                title: '5,000+ Heavy-Duty Galvanized Cantilever & Job Brackets',
-                category: 'brackets',
-                catLabel: 'Custom Job Brackets',
-                specs: '8mm & 10mm MS Plate • High-Penetration MIG Welding • Slotted Mounting',
-                location: 'Multiple Locations'
-            },
-            {
-                title: '30m Telecom & Smart-Surveillance Monopole Structure',
-                category: 'towers',
-                catLabel: 'Telecom & Power Monopoles',
-                specs: 'Octagonal Single Shaft • Flanged Joint Assembly • Zero-Tilt Plumb Alignment',
-                location: 'Multiple Locations in Gujarat'
-            },
-        ];
 
         function renderProjects(filter = 'all') {
             const grid = document.getElementById('projectsGrid');
             const filtered = filter === 'all' ? projectsData : projectsData.filter(p => p.category === filter);
 
-            grid.innerHTML = filtered.map(proj => `
-                <div class="card-corporate rounded-2xl p-6 flex flex-col justify-between">
+            grid.innerHTML = filtered.map(proj => {
+                const origIdx = projectsData.indexOf(proj);
+                return `
+                <article class="card-corporate rounded-2xl overflow-hidden flex flex-col justify-between group">
                     <div>
-                        <div class="flex items-center justify-between text-xs mb-3">
-                            <span class="px-2.5 py-1 rounded-md bg-royal-50 text-royal-700 border border-royal-100 font-tech font-bold uppercase">${proj.catLabel}</span>
-                            <span class="text-emerald-600 font-semibold"><i class="fa-solid fa-circle-check mr-1"></i>Completed</span>
+                        <!-- Project Photo -->
+                        <div onclick="openLightbox('projects', ${origIdx})" class="relative aspect-[16/10] bg-royal-950 overflow-hidden cursor-pointer">
+                            <img src="${proj.image}" alt="${proj.title}" loading="lazy" class="w-full h-full object-cover ${proj.imgPos} group-hover:scale-105 transition duration-500">
+                            <div class="absolute inset-0 bg-gradient-to-t from-royal-950/75 via-transparent to-transparent"></div>
+                            <span class="absolute top-3 left-3 px-2.5 py-1 rounded-md bg-white/95 text-royal-800 font-tech text-[11px] font-bold uppercase shadow-sm">${proj.catLabel}</span>
+                            <span class="absolute top-3 right-3 px-2.5 py-1 rounded-md bg-emerald-600/90 text-white text-[11px] font-semibold backdrop-blur-sm">
+                                <i class="fa-solid fa-circle-check mr-1"></i>Completed
+                            </span>
+                            <span class="absolute bottom-3 right-3 w-8 h-8 rounded-lg bg-black/50 text-white flex items-center justify-center text-xs backdrop-blur-sm opacity-90 group-hover:bg-royal-600 transition">
+                                <i class="fa-solid fa-magnifying-glass-plus"></i>
+                            </span>
                         </div>
-                        <h3 class="font-display text-2xl text-royal-950 font-bold tracking-wide mb-2">${proj.title}</h3>
-                        <p class="text-xs text-slate-600 bg-slate-50 p-3.5 rounded-xl border border-slate-200 mb-4">
-                            <strong class="text-royal-700 block mb-1">Technical Scope:</strong>
-                            ${proj.specs}
-                        </p>
+
+                        <!-- Card Content -->
+                        <div class="p-5 sm:p-6 pb-4">
+                            <h3 class="font-display text-2xl text-royal-950 font-bold tracking-wide leading-tight mb-2.5">${proj.title}</h3>
+                            <p class="text-xs text-slate-600 bg-slate-50 p-3 rounded-xl border border-slate-200">
+                                <strong class="text-royal-700 block mb-0.5">Technical Scope:</strong>
+                                ${proj.specs}
+                            </p>
+                        </div>
                     </div>
-                    <div class="flex items-center justify-between text-xs pt-3 border-t border-slate-100 text-slate-500">
-                        <span><i class="fa-solid fa-location-dot text-royal-500 mr-1"></i> ${proj.location}</span>
-                        <button onclick="selectServiceForQuote('${proj.catLabel}')" class="text-royal-600 hover:underline font-bold">Request Similar Quote →</button>
+                    <div class="px-5 sm:px-6 pb-5 pt-3 border-t border-slate-100 flex items-center justify-between gap-2 text-xs text-slate-500">
+                        <span class="truncate" title="${proj.location}"><i class="fa-solid fa-location-dot text-royal-500 mr-1"></i> ${proj.location}</span>
+                        <button type="button" onclick="selectServiceForQuote('${proj.catLabel}')" class="text-royal-600 hover:underline font-bold whitespace-nowrap">Request Quote →</button>
                     </div>
-                </div>
+                </article>
+            `;
+            }).join('');
+        }
+
+        function renderWorkshopGallery() {
+            const grid = document.getElementById('workshopGrid');
+            grid.innerHTML = workshopPhotos.map((item, idx) => `
+                <figure onclick="openLightbox('workshop', ${idx})" class="group relative rounded-2xl overflow-hidden bg-royal-900 border border-royal-800 hover:border-sky-400 cursor-pointer shadow-lg transition">
+                    <div class="aspect-[3/4] overflow-hidden">
+                        <img src="${item.image}" alt="${item.title}" loading="lazy" class="w-full h-full object-cover object-center group-hover:scale-105 transition duration-500">
+                    </div>
+                    <div class="absolute inset-0 bg-gradient-to-t from-royal-950/95 via-royal-950/20 to-transparent"></div>
+                    <span class="absolute top-3 left-3 px-2.5 py-1 rounded-md bg-royal-600/90 text-white font-tech text-[11px] font-bold uppercase tracking-wider backdrop-blur-sm">
+                        ${item.tag}
+                    </span>
+                    <span class="absolute top-3 right-3 w-8 h-8 rounded-lg bg-black/50 text-white flex items-center justify-center text-xs group-hover:bg-sky-400 group-hover:text-royal-950 transition">
+                        <i class="fa-solid fa-expand"></i>
+                    </span>
+                    <figcaption class="absolute bottom-0 inset-x-0 p-4">
+                        <h3 class="font-display text-xl text-white font-bold leading-tight">${item.title}</h3>
+                        <p class="text-[11px] text-blue-200 mt-1 line-clamp-2">${item.desc}</p>
+                    </figcaption>
+                </figure>
             `).join('');
         }
 
         function filterProjects(category) {
             document.querySelectorAll('.proj-filter').forEach(btn => {
-                if (btn.dataset.filter === category) {
-                    btn.className = 'proj-filter px-4 py-2 rounded-lg text-xs font-tech font-bold uppercase tracking-wider bg-royal-600 text-white shadow transition';
-                } else {
-                    btn.className = 'proj-filter px-4 py-2 rounded-lg text-xs font-tech font-bold uppercase tracking-wider bg-white text-slate-700 border border-slate-200 hover:border-royal-500 transition';
-                }
+                const isActive = btn.dataset.filter === category;
+                btn.className = isActive
+                    ? 'proj-filter px-4 py-2 rounded-lg text-xs font-tech font-bold uppercase tracking-wider bg-royal-600 text-white shadow transition'
+                    : 'proj-filter px-4 py-2 rounded-lg text-xs font-tech font-bold uppercase tracking-wider bg-white text-slate-700 border border-slate-200 hover:border-royal-500 transition';
             });
             renderProjects(category);
         }
 
-        // Modal Handlers
+        // Lightbox Handlers
+        function openLightbox(source, index) {
+            activeLightboxList = source === 'projects'
+                ? projectsData.map(p => ({ image: p.image, tag: p.catLabel, title: p.title, desc: `${p.specs} • ${p.location}` }))
+                : workshopPhotos;
+            activeLightboxIndex = index;
+            updateLightboxContent();
+            document.getElementById('lightboxModal').classList.remove('hidden');
+            document.body.style.overflow = 'hidden';
+        }
+
+        function updateLightboxContent() {
+            const item = activeLightboxList[activeLightboxIndex];
+            if (!item) return;
+            const img = document.getElementById('lightboxImg');
+            img.src = item.image;
+            img.alt = item.title;
+            document.getElementById('lightboxTag').textContent = item.tag;
+            document.getElementById('lightboxTitle').textContent = item.title;
+            document.getElementById('lightboxDesc').textContent = item.desc;
+        }
+
+        function navigateLightbox(step) {
+            if (!activeLightboxList.length) return;
+            activeLightboxIndex = (activeLightboxIndex + step + activeLightboxList.length) % activeLightboxList.length;
+            updateLightboxContent();
+        }
+
+        function closeLightbox() {
+            document.getElementById('lightboxModal').classList.add('hidden');
+            document.body.style.overflow = '';
+        }
+
+        // Spec Modal Handlers
         function openSpecModal(serviceId) {
             const item = servicesData.find(s => s.id === serviceId);
             if (!item) return;
@@ -1056,40 +1191,49 @@
             document.getElementById('modalDesc').textContent = item.shortDesc;
             document.getElementById('modalSpecs').innerHTML = item.specs.map(sp => `
                 <li class="flex items-start gap-2">
-                    <i class="fa-solid fa-circle-check text-royal-600 mt-0.5"></i>
+                    <i class="fa-solid fa-circle-check text-royal-600 mt-0.5 shrink-0"></i>
                     <span>${sp}</span>
                 </li>
             `).join('');
 
-            const quoteBtn = document.getElementById('modalQuoteBtn');
-            quoteBtn.onclick = () => {
+            document.getElementById('modalQuoteBtn').onclick = () => {
                 closeModal();
                 selectServiceForQuote(item.title);
             };
 
             document.getElementById('specModal').classList.remove('hidden');
+            document.body.style.overflow = 'hidden';
         }
 
         function closeModal() {
             document.getElementById('specModal').classList.add('hidden');
+            document.body.style.overflow = '';
         }
 
-        // Smooth scroll to quote form and auto-select service
+        // Smooth scroll to quote form and exact-match service selection
         function selectServiceForQuote(serviceName) {
             const selectEl = document.getElementById('serviceType');
-            for (let i = 0; i < selectEl.options.length; i++) {
-                if (selectEl.options[i].value.toLowerCase().includes(serviceName.toLowerCase().split(' ')[0])) {
-                    selectEl.selectedIndex = i;
-                    break;
-                }
+            const target = serviceName.toLowerCase();
+
+            let matchedIndex = Array.from(selectEl.options).findIndex(
+                opt => opt.value.toLowerCase() === target
+            );
+            if (matchedIndex === -1) {
+                matchedIndex = Array.from(selectEl.options).findIndex(
+                    opt => opt.value.toLowerCase().includes(target)
+                );
             }
+            if (matchedIndex !== -1) {
+                selectEl.selectedIndex = matchedIndex;
+            }
+
             const badge = document.getElementById('selectedServiceBadge');
             badge.textContent = `Selected: ${selectEl.value}`;
             badge.className = 'px-3 py-1 rounded-full bg-royal-600 text-white text-xs font-tech font-bold shadow-sm';
 
             updateLivePreview();
             document.getElementById('contact').scrollIntoView({ behavior: 'smooth' });
-            setTimeout(() => document.getElementById('clientName').focus(), 600);
+            setTimeout(() => document.getElementById('clientName').focus(), 550);
         }
 
         // Toggle Hinglish/English Hero Description
@@ -1100,22 +1244,24 @@
             const btn = document.getElementById('langToggleBtn');
             if (isHinglish) {
                 heroDesc.innerHTML = `<strong class="text-white">SHAH ENTERPRISE (शाह एंटरप्राइज)</strong> में आपका स्वागत है। हमारे यहाँ सभी प्रकार का <span class="text-sky-300 font-semibold">Heavy Fabrication, हाई-प्रिसीजन MIG Welding, कस्टम Job Brackets, All-Type Brackets, फैक्ट्री Shade Structure, High Mast Tower, Monopole</span> और <span class="text-sky-300 font-semibold">Heavy Alignment</span> का काम पूरी मजबूती और गारंटी के साथ किया जाता है।`;
-                btn.innerHTML = `<i class="fa-solid fa-language text-sky-300"></i> <span>Switch to English</span>`;
+                btn.innerHTML = `<i class="fa-solid fa-language text-sky-300"></i> <span>English View</span>`;
             } else {
                 heroDesc.innerHTML = `Welcome to <strong class="text-white">SHAH ENTERPRISE (शाह एंटरप्राइज)</strong>. We specialize in industrial-grade <span class="text-sky-300 font-semibold">Heavy Fabrication</span>, high-penetration <span class="text-sky-300 font-semibold">MIG Welding</span>, custom <span class="text-sky-300 font-semibold">Job Brackets, All-Type Brackets, Shade Structures, High Mast Towers, Monopoles,</span> and precision <span class="text-sky-300 font-semibold">Heavy Alignment</span>.`;
-                btn.innerHTML = `<i class="fa-solid fa-language text-sky-300"></i> <span>हिंदी / Hinglish View</span>`;
+                btn.innerHTML = `<i class="fa-solid fa-language text-sky-300"></i> <span>हिंदी / Hinglish</span>`;
             }
         }
 
-        // Mobile Menu Toggle
-        function toggleMobileMenu() {
+        function toggleMobileMenu(forceState) {
             const menu = document.getElementById('mobileMenu');
             const icon = document.getElementById('menuIcon');
-            menu.classList.toggle('hidden');
-            icon.className = menu.classList.contains('hidden') ? 'fa-solid fa-bars text-xl' : 'fa-solid fa-xmark text-xl';
+            const btn = document.getElementById('mobileMenuBtn');
+            const shouldOpen = typeof forceState === 'boolean' ? forceState : menu.classList.contains('hidden');
+
+            menu.classList.toggle('hidden', !shouldOpen);
+            icon.className = shouldOpen ? 'fa-solid fa-xmark text-lg' : 'fa-solid fa-bars text-lg';
+            btn.setAttribute('aria-expanded', String(shouldOpen));
         }
 
-        // Build Formatted Quote Message & Live Preview
         function buildInquiryMessage(refId = 'SE-QUOTE') {
             const name = document.getElementById('clientName').value.trim() || '[Your Name / Company]';
             const phone = document.getElementById('clientPhone').value.trim() || '[Your Phone Number]';
@@ -1158,13 +1304,13 @@
             const refId = generateRefId();
             const message = buildInquiryMessage(refId);
             showConfirmationBox(refId, 'WhatsApp');
-            window.open(`https://wa.me/918141824176?text=${encodeURIComponent(message)}`, '_blank');
+            window.open(`https://wa.me/${SITE_CONFIG.whatsappNumber}?text=${encodeURIComponent(message)}`, '_blank', 'noopener,noreferrer');
         }
 
         function handleEmailSubmit() {
-            const name = document.getElementById('clientName').value.trim();
-            if (!name) {
-                document.getElementById('clientName').focus();
+            const nameInput = document.getElementById('clientName');
+            if (!nameInput.value.trim()) {
+                nameInput.focus();
                 return;
             }
             const refId = generateRefId();
@@ -1172,15 +1318,27 @@
             const subject = `Industrial Work Quote Request [#${refId}] - ${service}`;
             const body = buildInquiryMessage(refId);
             showConfirmationBox(refId, 'Official Email');
-            window.location.href = `mailto:shahenterprisesshah24@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+            window.location.href = `mailto:${SITE_CONFIG.emailAddress}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
         }
 
-        // Initialize Page
-        window.onload = function () {
+        // Keyboard support for Modals & Lightbox
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape') {
+                closeModal();
+                closeLightbox();
+            } else if (!document.getElementById('lightboxModal').classList.contains('hidden')) {
+                if (e.key === 'ArrowRight') navigateLightbox(1);
+                if (e.key === 'ArrowLeft') navigateLightbox(-1);
+            }
+        });
+
+        document.addEventListener('DOMContentLoaded', () => {
+            document.getElementById('yearSpan').textContent = new Date().getFullYear();
             renderServices();
             renderProjects('all');
+            renderWorkshopGallery();
             updateLivePreview();
-        };
+        });
     </script>
 </body>
 </html>
