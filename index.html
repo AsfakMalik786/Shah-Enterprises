@@ -4,6 +4,36 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>SHAH ENTERPRISE | Heavy Fabrication, High Mast Towers & Industrial Engineering</title>
+    <meta name="description" content="SHAH ENTERPRISE - Industrial Heavy Fabrication, Precision MIG Welding, Custom Job Brackets, Shade Structures, High Mast Towers, Monopoles & Heavy Alignment.">
+
+    <!-- Favicon (Browser Tab & Google Search Result Logo) -->
+    <link rel="icon" type="image/png" sizes="48x48" href="logo.png">
+    <link rel="icon" type="image/png" sizes="192x192" href="logo.png">
+    <link rel="shortcut icon" href="logo.png" type="image/png">
+    <link rel="apple-touch-icon" sizes="180x180" href="logo.png">
+
+    <!-- Open Graph / WhatsApp / Social Share Preview Logo -->
+    <!-- NOTE: Replace YOUR-DOMAIN.COM with your live website URL -->
+    <meta property="og:title" content="SHAH ENTERPRISE | Heavy Fabrication, High Mast Towers & Industrial Engineering">
+    <meta property="og:description" content="Heavy Structural Fabrication, Precision MIG Welding, Custom Job Brackets, Shade Structures, High Mast Towers, Monopoles & Heavy Alignment.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://shahenterprises.ind.in/">
+    <meta property="og:image" content="https://shahenterprises.ind.in/logo.png">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:image" content="https://shahenterprises.ind.in/logo.png">
+
+    <!-- Google Search Organization Logo Schema (JSON-LD) -->
+    <!-- NOTE: Replace YOUR-DOMAIN.COM with your live website URL -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "name": "SHAH ENTERPRISE",
+      "url": "https://shahenterprises.ind.in",
+      "logo": "https://shahenterprises.ind.in/logo.png"
+    }
+    </script>
+
     <!-- Tailwind CSS -->
     <script src="https://cdn.tailwindcss.com"></script>
     <!-- Google Fonts: Teko for Industrial Headings, Inter for Body, Rajdhani for Tech Specs -->
@@ -45,6 +75,31 @@
             background-color: #f8fafc;
             color: #0f172a;
             overflow-x: hidden;
+        }
+
+        /* Clean SE Emblem Framing from logo.png for Header & Footer */
+        .se-logo-badge {
+            background: linear-gradient(135deg, #0f3161 0%, #2563eb 50%, #38bdf8 100%);
+            padding: 2px;
+            box-shadow: 0 4px 14px rgba(15, 76, 129, 0.28);
+        }
+
+        .se-logo-inner {
+            background-color: #000000;
+            width: 100%;
+            height: 100%;
+            overflow: hidden;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .se-logo-emblem {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            clip-path: inset(0 0 45% 0);
+            transform: translateY(21.5%) scale(1.62);
         }
 
         /* Engineering Blueprint Hero Grid */
@@ -104,8 +159,8 @@
         <div class="max-w-7xl mx-auto flex flex-wrap justify-between items-center gap-2">
             <div class="flex items-center space-x-4">
                 <span class="flex items-center gap-1.5 font-tech font-bold tracking-wider text-sky-400">
-                    <i class="fa-solid fa-certificate"></i> ISO STANDARD INDUSTRIAL FABRICATION & ENGINEERING
-                </span>
+                    <i class="fa-solid fa-certificate"></i>
+               </span>
                 <span class="hidden md:inline text-slate-600">|</span>
                 <span class="hidden md:flex items-center gap-1.5 text-blue-100">
                     <i class="fa-solid fa-check-double text-sky-400"></i> Fabrication • MIG Welding • Job Brackets • High Mast • Monopoles
@@ -125,19 +180,11 @@
     <!-- Main Sticky Navbar (Crisp White & Royal Blue Theme) -->
     <header class="sticky top-0 z-50 bg-white/95 backdrop-blur-md border-b border-slate-200 shadow-sm">
         <div class="max-w-7xl mx-auto px-4 sm:px-8 h-20 flex items-center justify-between">
-            <!-- Custom Blue & White Geometric Emblem Logo -->
+            <!-- Brand SE Logo Badge + Company Name -->
             <a href="#home" class="flex items-center gap-3.5 group">
-                <div class="w-13 h-13 rounded-xl bg-gradient-to-br from-royal-800 via-royal-600 to-royal-500 p-0.5 shadow-md group-hover:scale-105 transition">
-                    <div class="w-12 h-12 rounded-[10px] bg-gradient-to-br from-royal-700 to-royal-600 flex items-center justify-center relative overflow-hidden">
-                        <!-- Custom Blue & White SVG 3D Emblem Logo -->
-                        <svg viewBox="0 0 64 64" class="w-9 h-9">
-                            <!-- Outer White Hexagon Frame -->
-                            <polygon points="32,4 56,18 56,46 32,60 8,46 8,18" fill="none" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round"/>
-                            <!-- Inner Geometric Steel Tower / 'S' Monogram in Crisp White & Sky Blue -->
-                            <path d="M22,22 L42,22 L42,28 L27,28 L27,31 L42,31 L42,44 L22,44 L22,38 L37,38 L37,35 L22,35 Z" fill="#ffffff"/>
-                            <circle cx="32" cy="13" r="2.5" fill="#7dd3fc"/>
-                            <circle cx="32" cy="51" r="2.5" fill="#7dd3fc"/>
-                        </svg>
+                <div class="se-logo-badge w-12 h-12 sm:w-14 sm:h-14 rounded-xl group-hover:scale-105 transition shrink-0">
+                    <div class="se-logo-inner rounded-[10px]">
+                        <img src="logo.png" alt="SHAH ENTERPRISE Logo" class="se-logo-emblem">
                     </div>
                 </div>
                 <div>
@@ -304,7 +351,7 @@
             <!-- Key Counters Banner -->
             <div class="grid grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6 mt-14 pt-10 border-t border-white/15">
                 <div class="bg-white/10 backdrop-blur-sm border border-white/20 p-5 rounded-xl text-center">
-                    <p class="font-display text-4xl sm:text-5xl font-bold text-sky-300">500+</p>
+                    <p class="font-display text-4xl sm:text-5xl font-bold text-sky-300">200+</p>
                     <p class="text-xs sm:text-sm text-blue-100 font-medium mt-1">Fabrication & Shade Projects</p>
                 </div>
                 <div class="bg-white/10 backdrop-blur-sm border border-white/20 p-5 rounded-xl text-center">
@@ -312,7 +359,7 @@
                     <p class="text-xs sm:text-sm text-blue-100 font-medium mt-1">Job & Mounting Brackets</p>
                 </div>
                 <div class="bg-white/10 backdrop-blur-sm border border-white/20 p-5 rounded-xl text-center">
-                    <p class="font-display text-4xl sm:text-5xl font-bold text-sky-300">150+</p>
+                    <p class="font-display text-4xl sm:text-5xl font-bold text-sky-300">1000+</p>
                     <p class="text-xs sm:text-sm text-blue-100 font-medium mt-1">High Mast & Monopole Towers</p>
                 </div>
                 <div class="bg-white/10 backdrop-blur-sm border border-white/20 p-5 rounded-xl text-center">
@@ -356,7 +403,7 @@
                     ALL-TYPE BRACKETS, HIGH MAST & MONOPOLE SPECIALISTS
                 </h2>
                 <p class="text-blue-200 text-sm sm:text-base mt-2">
-                    From high-volume custom Job Brackets to 30-meter High Mast Lighting Towers, Monopoles, and Factory Shade Structures — Shah Enterprise delivers complete fabrication and alignment.
+                    From high-volume custom Job Brackets to 60-meter High Mast Lighting Towers, Monopoles, and Factory Shade Structures — Shah Enterprise delivers complete fabrication and alignment.
                 </p>
             </div>
 
@@ -707,8 +754,10 @@
                 <!-- Col 1: Brand -->
                 <div class="space-y-4">
                     <div class="flex items-center gap-3">
-                        <div class="w-10 h-10 rounded-lg bg-white text-royal-800 flex items-center justify-center font-bold shadow">
-                            <i class="fa-solid fa-industry text-lg"></i>
+                        <div class="se-logo-badge w-12 h-12 rounded-xl shrink-0">
+                            <div class="se-logo-inner rounded-[10px]">
+                                <img src="logo.png" alt="SHAH ENTERPRISE Logo" class="se-logo-emblem">
+                            </div>
                         </div>
                         <span class="font-display text-3xl font-bold tracking-wider text-white">SHAH <span class="text-sky-400">ENTERPRISE</span></span>
                     </div>
@@ -850,9 +899,9 @@
                 id: 'high-mast',
                 number: '06',
                 title: 'High Mast Lighting Towers',
-                hindiTitle: 'हाई मास्ट टावर (12m to 30m+ Towers)',
+                hindiTitle: 'हाई मास्ट टावर (12m to 60m+ Towers)',
                 icon: 'fa-tower-observation',
-                badge: '12m to 30m+ Height',
+                badge: '12m to 60m+ Height',
                 shortDesc: 'Polygonal & lattice High Mast Lighting Towers with lantern rings, winch systems, foundation bolts, and crane erection.',
                 specs: [
                     '12m, 16m, 20m, 25m & 30m Polygonal Tapered High Masts',
@@ -926,47 +975,33 @@
         // Portfolio Projects Data
         const projectsData = [
             {
-                title: '25-Meter High Mast Lighting Tower Installation',
+                title: '64-Meter High Mast Lighting Tower Installation',
                 category: 'towers',
                 catLabel: 'High Mast Lighting Towers',
                 specs: 'Polygonal Galvanized Mast • 12 LED Floodlight Ring • Foundation Alignment',
-                location: 'Industrial Logistics Yard'
+                location: 'Mundra Solar Technospark Pvt Ltd and Multiple Locations'
             },
             {
                 title: '18,000 Sq.Ft. Factory Shade Structure & Truss Roof',
                 category: 'shades',
                 catLabel: 'Industrial Shade Structures',
                 specs: 'Heavy I-Beam Columns • Tubular Roof Trusses • Galvalume Sheet Cladding',
-                location: 'GIDC Manufacturing Plant'
+                location: 'Ahmedabad'
             },
             {
                 title: '5,000+ Heavy-Duty Galvanized Cantilever & Job Brackets',
                 category: 'brackets',
                 catLabel: 'Custom Job Brackets',
                 specs: '8mm & 10mm MS Plate • High-Penetration MIG Welding • Slotted Mounting',
-                location: 'Infrastructure Supply Batch'
+                location: 'Multiple Locations'
             },
             {
                 title: '30m Telecom & Smart-Surveillance Monopole Structure',
                 category: 'towers',
                 catLabel: 'Telecom & Power Monopoles',
                 specs: 'Octagonal Single Shaft • Flanged Joint Assembly • Zero-Tilt Plumb Alignment',
-                location: 'Highway Corridor Project'
+                location: 'Multiple Locations in Gujarat'
             },
-            {
-                title: 'EOT Crane Gantry Girder & Heavy Column Alignment',
-                category: 'alignment',
-                catLabel: 'Heavy Machinery & Structural Alignment',
-                specs: '20-Ton Capacity Gantry • Precision Laser Leveling & Structural Welding',
-                location: 'Steel Engineering Unit'
-            },
-            {
-                title: 'Commercial Warehouse Canopy & Custom Machinery Skids',
-                category: 'shades',
-                catLabel: 'Heavy Structural Fabrication',
-                specs: 'Weather-Proof Cantilever Shade • Custom MS Base Frames & All-Type Brackets',
-                location: 'Industrial Logistics Park'
-            }
         ];
 
         function renderProjects(filter = 'all') {
@@ -1118,7 +1153,7 @@
             const refId = generateRefId();
             const message = buildInquiryMessage(refId);
             showConfirmationBox(refId, 'WhatsApp');
-            window.open(`https://wa.me/918141814176?text=${encodeURIComponent(message)}`, '_blank');
+            window.open(`https://wa.me/918141824176?text=${encodeURIComponent(message)}`, '_blank');
         }
 
         function handleEmailSubmit() {
@@ -1132,7 +1167,7 @@
             const subject = `Industrial Work Quote Request [#${refId}] - ${service}`;
             const body = buildInquiryMessage(refId);
             showConfirmationBox(refId, 'Official Email');
-            window.location.href = `mailto:info@shahenterprise.in?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+            window.location.href = `mailto:shahenterprisesshah24@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
         }
 
         // Initialize Page
